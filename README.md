@@ -1,5 +1,5 @@
-# 💫 About Me:
-Software developer with 2 years of experience building scalable, end-to-end web applications. Skilled in JavaScript, TypeScript, React.js, Node.js, Next.js, and PHP, Laravel on writing clean, maintainable code and solving real world problems.
+# About Me:
+Software developer with 2 years of experience building scalable, end-to-end web applications. Skilled in JavaScript, TypeScript, React.js, Node.js, Next.js, PHP, and Laravel, writing clean, maintainable code and solving real-world problems.
 
 
 ## 🌐 Socials:
